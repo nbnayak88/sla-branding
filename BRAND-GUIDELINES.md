@@ -15,9 +15,9 @@ The approved visual is the user-supplied file **`SLA Logo aspirational.png`** (s
 - The mission **ARCHITECTING EXPERIENCES FOR A BETTER WORLD**.
 - The lower ribbon **LEARN · ARCHITECT · TRANSFORM · LEAD**.
 
-**Source of truth:** the founder-supplied original PNG in the conversation. **Binary asset status:** not yet deposited in this GitHub repository; do not substitute a recreated mark and do not claim the file is available here until uploaded.
+**Source of truth:** [Founder-supplied original PNG](assets/logos/sla-logo-aspirational.png).
 
-**Reserved publish path:** `assets/logos/sla-logo-aspirational.png`
+**Canonical asset path:** `assets/logos/sla-logo-aspirational.png`
 
 ## Usage rules
 
@@ -30,7 +30,7 @@ The approved visual is the user-supplied file **`SLA Logo aspirational.png`** (s
 
 ## Deployment
 
-When the binary is available at the reserved path, refer to it in GitHub Pages as:
+Use this approved image in GitHub Pages:
 
 ```html
 <img src="https://raw.githubusercontent.com/nbnayak88/sla-branding/main/assets/logos/sla-logo-aspirational.png"
@@ -42,10 +42,10 @@ For pages sharing the brand, prefer an internally versioned copy or a reliable s
 
 ## Rollout targets
 
-- [ ] Upload the exact aspirational PNG to `assets/logos/sla-logo-aspirational.png`.
+- [x] Upload the exact aspirational PNG to `assets/logos/sla-logo-aspirational.png`.
 - [ ] Confirm its rendered appearance in this repository.
 - [ ] Update SuperIntern Labs Operations and Sales pages.
 - [ ] Update SuperFellow Labs pages.
 - [ ] Use the approved identity on future SuccessLabs products without changing historical assets.
 
-**Status:** Brand standard published. Image upload and downstream rollout pending.
+**Status:** The approved logo is published at the canonical path.

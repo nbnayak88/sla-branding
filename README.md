@@ -12,7 +12,7 @@ The new circular aspirational mark was supplied on **29 November 2026**. It feat
 
 Read the [visual identity and logo usage standard](BRAND-GUIDELINES.md).
 
-> **Asset status:** The original PNG has been received in the conversation but has **not yet been uploaded to this repository**. The reserved path is `assets/logos/sla-logo-aspirational.png`. Historical imagery should not be overwritten.
+The [approved original PNG](assets/logos/sla-logo-aspirational.png) is the canonical SuccessLabs Academy logo for GitHub Pages and future SuccessLabs web experiences.
 
 ## Brand lines
 
