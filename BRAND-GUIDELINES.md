@@ -49,3 +49,16 @@ For pages sharing the brand, prefer an internally versioned copy or a reliable s
 - [ ] Use the approved identity on future SuccessLabs products without changing historical assets.
 
 **Status:** The approved logo is published at the canonical path.
+
+## Generated documents, decks, sites and workbooks
+
+Applies to every SuccessLabs Academy output. Use the ready-made copies in `assets/logos/web/` (transparent outside the circle; artwork unchanged): `sla-logo.png` (1000 px), `sla-logo-512.png` (480 px), `sla-logo-160.png` (160 px).
+
+| Output | Placement |
+|---|---|
+| Word / PDF | Large on the cover; small in the header of every inner page |
+| PowerPoint | Large on cover and closing slides; top-right on every content slide |
+| Websites | Header at 48-64 CSS px; hero at 160-240 px; embed or serve from the same site |
+| Excel | Top-left of the first (cover or summary) sheet, about 96 px, never covering data |
+
+Keep the 1:1 ratio. Never recolour, redraw or retype the mark. Client-branded work keeps the client's template.
